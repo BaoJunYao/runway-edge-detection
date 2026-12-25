@@ -1,0 +1,142 @@
+[
+  {
+    "image": "B747_crosswind_touchdown.mp4180.jpg",
+    "group": "B747_crosswind_touchdown",
+    "box": [
+      558,
+      513,
+      776,
+      713
+    ]
+  },
+  {
+    "image": "B747_crosswind_touchdown.mp4270.jpg",
+    "group": "B747_crosswind_touchdown",
+    "box": [
+      511,
+      491,
+      826,
+      748
+    ]
+  },
+  {
+    "image": "B747_crosswind_touchdown.mp4360.jpg",
+    "group": "B747_crosswind_touchdown",
+    "box": [
+      453,
+      483,
+      987,
+      888
+    ]
+  },
+  {
+    "image": "POV Landing a Boeing 777.mp4270.jpg",
+    "group": "POV Landing a Boeing 777",
+    "box": [
+      512,
+      576,
+      735,
+      751
+    ]
+  },
+  {
+    "image": "POV Landing a Boeing 777.mp4360.jpg",
+    "group": "POV Landing a Boeing 777",
+    "box": [
+      437,
+      578,
+      752,
+      802
+    ]
+  },
+  {
+    "image": "POV Landing a Boeing 777.mp4450.jpg",
+    "group": "POV Landing a Boeing 777",
+    "box": [
+      333,
+      564,
+      903,
+      944
+    ]
+  },
+  {
+    "image": "landing6.mp4450.jpg",
+    "group": "landing6",
+    "box": [
+      995,
+      137,
+      1194,
+      308
+    ]
+  },
+  {
+    "image": "landing6.mp4540.jpg",
+    "group": "landing6",
+    "box": [
+      953,
+      132,
+      1259,
+      339
+    ]
+  },
+  {
+    "image": "landing6.mp4630.jpg",
+    "group": "landing6",
+    "box": [
+      827,
+      128,
+      1427,
+      420
+    ]
+  },
+  {
+    "image": "landing8.mp4540.jpg",
+    "group": "landing8",
+    "box": [
+      958,
+      504,
+      1114,
+      622
+    ]
+  },
+  {
+    "image": "landing8.mp4630.jpg",
+    "group": "landing8",
+    "box": [
+      892,
+      486,
+      1131,
+      640
+    ]
+  },
+  {
+    "image": "landing8.mp4720.jpg",
+    "group": "landing8",
+    "box": [
+      794,
+      454,
+      1250,
+      687
+    ]
+  },
+  {
+    "image": "landing4.mp4180.jpg",
+    "group": "landing4",
+    "box": [
+      719,
+      825,
+      1193,
+      1011
+    ]
+  },
+  {
+    "image": "landing5.mp490.jpg",
+    "group": "landing5",
+    "box": [
+      803,
+      877,
+      1211,
+      1047
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.pt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+materials/Real_Aircraft_Landing_Footage_Dataset/labels/** -text

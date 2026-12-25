@@ -1,0 +1,288 @@
+{
+  "traditional": {
+    "precision": 0.5510204081632653,
+    "recall": 0.7310344827586207,
+    "f1": 0.6283895048852782,
+    "images": 8,
+    "seconds": 0.39849859999958426,
+    "cases": {
+      "POV Landing a Boeing 777": {
+        "precision": 0.9855072463768116,
+        "recall": 1.0,
+        "f1": 0.9927007299270074
+      },
+      "landing6": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "landing8": {
+        "precision": 0.22018348623853212,
+        "recall": 0.5106382978723404,
+        "f1": 0.3076923076923077
+      },
+      "landing4": {
+        "precision": 0.8888888888888888,
+        "recall": 0.9545454545454546,
+        "f1": 0.9205479452054794
+      },
+      "landing5": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "details": [
+      {
+        "image": "POV Landing a Boeing 777.mp4360.jpg",
+        "case": "POV Landing a Boeing 777",
+        "counts": [
+          26.0,
+          26.0,
+          22.0,
+          22.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "image": "POV Landing a Boeing 777.mp4450.jpg",
+        "case": "POV Landing a Boeing 777",
+        "counts": [
+          42.0,
+          43.0,
+          39.0,
+          39.0
+        ],
+        "precision": 0.9767441860465116,
+        "recall": 1.0,
+        "f1": 0.988235294117647
+      },
+      {
+        "image": "landing6.mp4450.jpg",
+        "case": "landing6",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing6.mp4540.jpg",
+        "case": "landing6",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing6.mp4630.jpg",
+        "case": "landing6",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing8.mp4720.jpg",
+        "case": "landing8",
+        "counts": [
+          24.0,
+          109.0,
+          24.0,
+          47.0
+        ],
+        "precision": 0.22018348623853212,
+        "recall": 0.5106382978723404,
+        "f1": 0.3076923076923077
+      },
+      {
+        "image": "landing4.mp4180.jpg",
+        "case": "landing4",
+        "counts": [
+          16.0,
+          18.0,
+          21.0,
+          22.0
+        ],
+        "precision": 0.8888888888888888,
+        "recall": 0.9545454545454546,
+        "f1": 0.9205479452054794
+      },
+      {
+        "image": "landing5.mp490.jpg",
+        "case": "landing5",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          15.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ],
+    "positive_side_f1": 0.6283895048852782,
+    "false_positive_sides": 0,
+    "negative_sides": 6
+  },
+  "deep": {
+    "precision": 0.5918367346938775,
+    "recall": 0.6758620689655173,
+    "f1": 0.6310647274342178,
+    "images": 8,
+    "seconds": 0.3315855999971973,
+    "cases": {
+      "POV Landing a Boeing 777": {
+        "precision": 0.9714285714285714,
+        "recall": 1.0,
+        "f1": 0.9855072463768115
+      },
+      "landing6": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "landing8": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "landing4": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889
+      },
+      "landing5": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      }
+    },
+    "details": [
+      {
+        "image": "POV Landing a Boeing 777.mp4360.jpg",
+        "case": "POV Landing a Boeing 777",
+        "counts": [
+          26.0,
+          28.0,
+          22.0,
+          22.0
+        ],
+        "precision": 0.9285714285714286,
+        "recall": 1.0,
+        "f1": 0.962962962962963
+      },
+      {
+        "image": "POV Landing a Boeing 777.mp4450.jpg",
+        "case": "POV Landing a Boeing 777",
+        "counts": [
+          42.0,
+          42.0,
+          39.0,
+          39.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "image": "landing6.mp4450.jpg",
+        "case": "landing6",
+        "counts": [
+          0.0,
+          19.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing6.mp4540.jpg",
+        "case": "landing6",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing6.mp4630.jpg",
+        "case": "landing6",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing8.mp4720.jpg",
+        "case": "landing8",
+        "counts": [
+          0.0,
+          48.0,
+          0.0,
+          47.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "landing4.mp4180.jpg",
+        "case": "landing4",
+        "counts": [
+          28.0,
+          35.0,
+          22.0,
+          22.0
+        ],
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889
+      },
+      {
+        "image": "landing5.mp490.jpg",
+        "case": "landing5",
+        "counts": [
+          20.0,
+          24.0,
+          15.0,
+          15.0
+        ],
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      }
+    ],
+    "positive_side_f1": 0.665456886963648,
+    "false_positive_sides": 2,
+    "negative_sides": 6
+  }
+}

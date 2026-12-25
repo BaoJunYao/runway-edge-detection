@@ -1,0 +1,1042 @@
+[
+ {
+  "image": "Barcelona.mp40.jpg",
+  "box": [
+   695,
+   380,
+   769,
+   497
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp490.jpg",
+  "box": [
+   718,
+   299,
+   797,
+   420
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4180.jpg",
+  "box": [
+   758,
+   305,
+   838,
+   438
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4270.jpg",
+  "box": [
+   760,
+   357,
+   849,
+   487
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4360.jpg",
+  "box": [
+   698,
+   345,
+   794,
+   480
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4450.jpg",
+  "box": [
+   663,
+   316,
+   765,
+   459
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4540.jpg",
+  "box": [
+   688,
+   307,
+   794,
+   458
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4630.jpg",
+  "box": [
+   655,
+   295,
+   769,
+   454
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4720.jpg",
+  "box": [
+   626,
+   275,
+   749,
+   447
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4810.jpg",
+  "box": [
+   684,
+   262,
+   821,
+   444
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp4990.jpg",
+  "box": [
+   666,
+   332,
+   836,
+   530
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp41260.jpg",
+  "box": [
+   570,
+   275,
+   856,
+   550
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Barcelona.mp41440.jpg",
+  "box": [
+   477,
+   194,
+   979,
+   559
+  ],
+  "group": "Barcelona"
+ },
+ {
+  "image": "Congonhas.mp41530.jpg",
+  "box": [
+   1009,
+   749,
+   1076,
+   808
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp41620.jpg",
+  "box": [
+   1013,
+   741,
+   1077,
+   793
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp41710.jpg",
+  "box": [
+   1010,
+   744,
+   1081,
+   807
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp41800.jpg",
+  "box": [
+   993,
+   742,
+   1070,
+   806
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp41890.jpg",
+  "box": [
+   972,
+   739,
+   1054,
+   809
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp42070.jpg",
+  "box": [
+   993,
+   773,
+   1089,
+   849
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp42160.jpg",
+  "box": [
+   994,
+   759,
+   1108,
+   837
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp42340.jpg",
+  "box": [
+   974,
+   732,
+   1123,
+   819
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp42430.jpg",
+  "box": [
+   986,
+   718,
+   1168,
+   807
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp42610.jpg",
+  "box": [
+   911,
+   738,
+   1206,
+   838
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Congonhas.mp42700.jpg",
+  "box": [
+   852,
+   749,
+   1264,
+   858
+  ],
+  "group": "Congonhas"
+ },
+ {
+  "image": "Male_Maldives.mp40.jpg",
+  "box": [
+   899,
+   274,
+   977,
+   399
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "Male_Maldives.mp490.jpg",
+  "box": [
+   900,
+   306,
+   981,
+   436
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "Male_Maldives.mp4180.jpg",
+  "box": [
+   904,
+   355,
+   992,
+   489
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "Male_Maldives.mp4270.jpg",
+  "box": [
+   880,
+   377,
+   974,
+   515
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "Male_Maldives.mp4360.jpg",
+  "box": [
+   833,
+   349,
+   939,
+   495
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "Male_Maldives.mp4450.jpg",
+  "box": [
+   821,
+   335,
+   936,
+   490
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "Male_Maldives.mp4990.jpg",
+  "box": [
+   791,
+   354,
+   1065,
+   587
+  ],
+  "group": "Male_Maldives"
+ },
+ {
+  "image": "landing.mp40.jpg",
+  "box": [
+   885,
+   623,
+   954,
+   697
+  ],
+  "group": "landing"
+ },
+ {
+  "image": "landing.mp490.jpg",
+  "box": [
+   806,
+   670,
+   890,
+   739
+  ],
+  "group": "landing"
+ },
+ {
+  "image": "landing.mp4180.jpg",
+  "box": [
+   817,
+   633,
+   905,
+   718
+  ],
+  "group": "landing"
+ },
+ {
+  "image": "landing.mp4270.jpg",
+  "box": [
+   847,
+   614,
+   956,
+   702
+  ],
+  "group": "landing"
+ },
+ {
+  "image": "landing7.mp40.jpg",
+  "box": [
+   762,
+   342,
+   865,
+   475
+  ],
+  "group": "landing7"
+ },
+ {
+  "image": "landing7.mp490.jpg",
+  "box": [
+   749,
+   318,
+   865,
+   449
+  ],
+  "group": "landing7"
+ },
+ {
+  "image": "landing7.mp4180.jpg",
+  "box": [
+   719,
+   344,
+   891,
+   508
+  ],
+  "group": "landing7"
+ },
+ {
+  "image": "landing10.mp40.jpg",
+  "box": [
+   897,
+   214,
+   1136,
+   380
+  ],
+  "group": "landing10"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4360.jpg",
+  "box": [
+   1086,
+   398,
+   1148,
+   473
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4450.jpg",
+  "box": [
+   1189,
+   404,
+   1265,
+   483
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4540.jpg",
+  "box": [
+   1169,
+   376,
+   1231,
+   455
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4630.jpg",
+  "box": [
+   1199,
+   317,
+   1260,
+   405
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4720.jpg",
+  "box": [
+   1174,
+   336,
+   1238,
+   427
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4810.jpg",
+  "box": [
+   1060,
+   376,
+   1126,
+   473
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4900.jpg",
+  "box": [
+   994,
+   418,
+   1077,
+   523
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp4990.jpg",
+  "box": [
+   958,
+   495,
+   1065,
+   614
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp41080.jpg",
+  "box": [
+   907,
+   513,
+   1037,
+   646
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "landing_oradea_romania_part2.mp41260.jpg",
+  "box": [
+   883,
+   479,
+   1064,
+   625
+  ],
+  "group": "landing_oradea_romania_part2"
+ },
+ {
+  "image": "sporty.mp40.jpg",
+  "box": [
+   1063,
+   732,
+   1158,
+   843
+  ],
+  "group": "sporty"
+ },
+ {
+  "image": "sporty.mp490.jpg",
+  "box": [
+   1048,
+   709,
+   1159,
+   828
+  ],
+  "group": "sporty"
+ },
+ {
+  "image": "sporty.mp4180.jpg",
+  "box": [
+   1041,
+   729,
+   1173,
+   853
+  ],
+  "group": "sporty"
+ },
+ {
+  "image": "sporty.mp4270.jpg",
+  "box": [
+   1031,
+   733,
+   1189,
+   870
+  ],
+  "group": "sporty"
+ },
+ {
+  "image": "sporty.mp4360.jpg",
+  "box": [
+   1010,
+   734,
+   1202,
+   889
+  ],
+  "group": "sporty"
+ },
+ {
+  "image": "sporty.mp4450.jpg",
+  "box": [
+   987,
+   726,
+   1261,
+   915
+  ],
+  "group": "sporty"
+ },
+ {
+  "image": "B747_crosswind_touchdown.mp40.jpg",
+  "box": [
+   610,
+   506,
+   755,
+   667
+  ],
+  "group": "B747_crosswind_touchdown"
+ },
+ {
+  "image": "B747_crosswind_touchdown.mp490.jpg",
+  "box": [
+   588,
+   496,
+   767,
+   675
+  ],
+  "group": "B747_crosswind_touchdown"
+ },
+ {
+  "image": "B747_crosswind_touchdown.mp4180.jpg",
+  "box": [
+   553,
+   508,
+   781,
+   718
+  ],
+  "group": "B747_crosswind_touchdown"
+ },
+ {
+  "image": "B747_crosswind_touchdown.mp4270.jpg",
+  "box": [
+   504,
+   485,
+   833,
+   754
+  ],
+  "group": "B747_crosswind_touchdown"
+ },
+ {
+  "image": "B747_crosswind_touchdown.mp4360.jpg",
+  "box": [
+   441,
+   474,
+   999,
+   897
+  ],
+  "group": "B747_crosswind_touchdown"
+ },
+ {
+  "image": "landing2.mp4180.jpg",
+  "box": [
+   831,
+   434,
+   887,
+   501
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4270.jpg",
+  "box": [
+   832,
+   432,
+   890,
+   498
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4360.jpg",
+  "box": [
+   821,
+   433,
+   884,
+   503
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4450.jpg",
+  "box": [
+   825,
+   416,
+   906,
+   493
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4540.jpg",
+  "box": [
+   842,
+   399,
+   922,
+   479
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4630.jpg",
+  "box": [
+   801,
+   405,
+   905,
+   492
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4720.jpg",
+  "box": [
+   804,
+   415,
+   927,
+   517
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4810.jpg",
+  "box": [
+   815,
+   387,
+   962,
+   498
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4900.jpg",
+  "box": [
+   826,
+   393,
+   1015,
+   533
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp4990.jpg",
+  "box": [
+   752,
+   360,
+   1065,
+   557
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "landing2.mp41080.jpg",
+  "box": [
+   415,
+   320,
+   1403,
+   767
+  ],
+  "group": "landing2"
+ },
+ {
+  "image": "amsterdam.mp40.jpg",
+  "box": [
+   508,
+   791,
+   1208,
+   905
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp490.jpg",
+  "box": [
+   486,
+   783,
+   1178,
+   924
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4180.jpg",
+  "box": [
+   1622,
+   806,
+   1705,
+   932
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4270.jpg",
+  "box": [
+   819,
+   657,
+   944,
+   743
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4360.jpg",
+  "box": [
+   907,
+   592,
+   1007,
+   679
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4450.jpg",
+  "box": [
+   1012,
+   651,
+   1078,
+   724
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4540.jpg",
+  "box": [
+   660,
+   622,
+   1215,
+   960
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4810.jpg",
+  "box": [
+   1419,
+   659,
+   1475,
+   751
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4900.jpg",
+  "box": [
+   1499,
+   720,
+   1566,
+   820
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp4990.jpg",
+  "box": [
+   776,
+   818,
+   930,
+   932
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp41080.jpg",
+  "box": [
+   613,
+   808,
+   834,
+   934
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp41170.jpg",
+  "box": [
+   1468,
+   675,
+   1563,
+   811
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp41260.jpg",
+  "box": [
+   1487,
+   676,
+   1604,
+   824
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp41350.jpg",
+  "box": [
+   1475,
+   682,
+   1617,
+   850
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "amsterdam.mp41440.jpg",
+  "box": [
+   1470,
+   655,
+   1667,
+   863
+  ],
+  "group": "amsterdam"
+ },
+ {
+  "image": "mumbai.mp40.jpg",
+  "box": [
+   1089,
+   469,
+   1255,
+   591
+  ],
+  "group": "mumbai"
+ },
+ {
+  "image": "mumbai.mp490.jpg",
+  "box": [
+   1084,
+   428,
+   1298,
+   565
+  ],
+  "group": "mumbai"
+ },
+ {
+  "image": "mumbai.mp4180.jpg",
+  "box": [
+   1049,
+   397,
+   1328,
+   583
+  ],
+  "group": "mumbai"
+ },
+ {
+  "image": "mumbai.mp4270.jpg",
+  "box": [
+   961,
+   361,
+   1360,
+   622
+  ],
+  "group": "mumbai"
+ },
+ {
+  "image": "mumbai.mp4360.jpg",
+  "box": [
+   819,
+   388,
+   1506,
+   756
+  ],
+  "group": "mumbai"
+ },
+ {
+  "image": "landing3.mp40.jpg",
+  "box": [
+   821,
+   641,
+   886,
+   693
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp490.jpg",
+  "box": [
+   848,
+   689,
+   909,
+   729
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp4180.jpg",
+  "box": [
+   843,
+   728,
+   927,
+   789
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp4270.jpg",
+  "box": [
+   891,
+   712,
+   958,
+   772
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp4360.jpg",
+  "box": [
+   869,
+   738,
+   989,
+   816
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp4450.jpg",
+  "box": [
+   862,
+   720,
+   1012,
+   811
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp4540.jpg",
+  "box": [
+   813,
+   678,
+   1045,
+   810
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "landing3.mp4630.jpg",
+  "box": [
+   738,
+   608,
+   1128,
+   841
+  ],
+  "group": "landing3"
+ },
+ {
+  "image": "dubai.mp40.jpg",
+  "box": [
+   674,
+   638,
+   786,
+   725
+  ],
+  "group": "dubai"
+ },
+ {
+  "image": "dubai.mp490.jpg",
+  "box": [
+   669,
+   631,
+   799,
+   731
+  ],
+  "group": "dubai"
+ },
+ {
+  "image": "dubai.mp4180.jpg",
+  "box": [
+   638,
+   631,
+   833,
+   759
+  ],
+  "group": "dubai"
+ },
+ {
+  "image": "dubai.mp4270.jpg",
+  "box": [
+   601,
+   639,
+   879,
+   794
+  ],
+  "group": "dubai"
+ },
+ {
+  "image": "dubai.mp4360.jpg",
+  "box": [
+   537,
+   648,
+   985,
+   866
+  ],
+  "group": "dubai"
+ }
+]

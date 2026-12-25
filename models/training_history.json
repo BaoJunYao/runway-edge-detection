@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "validation_f1": 0.7244309559939301,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 2,
+    "validation_f1": 0.7794862351533008,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 3,
+    "validation_f1": 0.7577332986742916,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 4,
+    "validation_f1": 0.6750493933612607,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 5,
+    "validation_f1": 0.6610527964906784,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 6,
+    "validation_f1": 0.7659851971913918,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 7,
+    "validation_f1": 0.7158957981320906,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 8,
+    "validation_f1": 0.6455300785778694,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 9,
+    "validation_f1": 0.7333005104817184,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 10,
+    "validation_f1": 0.779279727658219,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 11,
+    "validation_f1": 0.6883033465405128,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 12,
+    "validation_f1": 0.6999321158117433,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 13,
+    "validation_f1": 0.7683650659061128,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 14,
+    "validation_f1": 0.8561415125033535,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 15,
+    "validation_f1": 0.7090419372047936,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 16,
+    "validation_f1": 0.8572422737481417,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 17,
+    "validation_f1": 0.672069825436409,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 18,
+    "validation_f1": 0.7388751415509794,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 19,
+    "validation_f1": 0.7142968567194448,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 20,
+    "validation_f1": 0.7818426266628927,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 21,
+    "validation_f1": 0.7664392509798228,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 22,
+    "validation_f1": 0.7852521408182682,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 23,
+    "validation_f1": 0.7505734239086626,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 24,
+    "validation_f1": 0.7380191693290735,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 25,
+    "validation_f1": 0.6979727995894277,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 26,
+    "validation_f1": 0.7887263106743697,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 27,
+    "validation_f1": 0.8163989150844982,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 28,
+    "validation_f1": 0.8513719844697466,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 29,
+    "validation_f1": 0.7379017362393794,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 30,
+    "validation_f1": 0.7207679454837335,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 31,
+    "validation_f1": 0.7088941673264713,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 32,
+    "validation_f1": 0.7128499725052942,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 33,
+    "validation_f1": 0.7371170566065899,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 34,
+    "validation_f1": 0.7415730337078651,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 35,
+    "validation_f1": 0.8058577613477068,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 36,
+    "validation_f1": 0.8145896656534954,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 37,
+    "validation_f1": 0.7804785928184099,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 38,
+    "validation_f1": 0.8370894599422839,
+    "threshold": 0.5
+  },
+  {
+    "epoch": 39,
+    "validation_f1": 0.8309009310428371,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 40,
+    "validation_f1": 0.8280290867881763,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 41,
+    "validation_f1": 0.8269315116230165,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 42,
+    "validation_f1": 0.8248088296698844,
+    "threshold": 0.65
+  },
+  {
+    "epoch": 43,
+    "validation_f1": 0.8325203252032521,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 44,
+    "validation_f1": 0.8297190734351897,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 45,
+    "validation_f1": 0.8089811192379656,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 46,
+    "validation_f1": 0.8355339382607,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 47,
+    "validation_f1": 0.8346709470304975,
+    "threshold": 0.35
+  },
+  {
+    "epoch": 48,
+    "validation_f1": 0.8220362520982019,
+    "threshold": 0.35
+  }
+]

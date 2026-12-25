@@ -1,0 +1,44 @@
+# Local Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Keep the course test footage, video outputs and history on this machine
+/archive/
+/test_video/*
+!/test_video/README.md
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.zip
+/models/*.tmp
+/outputs/*
+!/outputs/frames.csv
+!/outputs/summary.csv
+!/outputs/evaluation/
+/outputs/evaluation/*
+!/outputs/evaluation/*.json
+!/outputs/evaluation/validation_*.jpg
+!/outputs/evaluation/near_*.jpg

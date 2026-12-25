@@ -1,0 +1,272 @@
+{
+  "traditional": {
+    "precision": 0.6967930029154519,
+    "recall": 0.7818181818181819,
+    "f1": 0.7368609736860974,
+    "images": 8,
+    "seconds": 0.40435720000823494,
+    "cases": {
+      "B747_crosswind_touchdown": {
+        "precision": 0.7485714285714286,
+        "recall": 0.8455882352941176,
+        "f1": 0.7941277246250757
+      },
+      "amsterdam": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "mumbai": {
+        "precision": 0.48717948717948717,
+        "recall": 0.9811320754716981,
+        "f1": 0.6510708401976936
+      },
+      "heathrow": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "details": [
+      {
+        "image": "B747_crosswind_touchdown.mp4360.jpg",
+        "case": "B747_crosswind_touchdown",
+        "counts": [
+          29.0,
+          69.0,
+          24.0,
+          45.0
+        ],
+        "precision": 0.42028985507246375,
+        "recall": 0.5333333333333333,
+        "f1": 0.47011144883485306
+      },
+      {
+        "image": "B747_crosswind_touchdown.mp4270.jpg",
+        "case": "B747_crosswind_touchdown",
+        "counts": [
+          55.0,
+          59.0,
+          49.0,
+          49.0
+        ],
+        "precision": 0.9322033898305084,
+        "recall": 1.0,
+        "f1": 0.9649122807017544
+      },
+      {
+        "image": "B747_crosswind_touchdown.mp4180.jpg",
+        "case": "B747_crosswind_touchdown",
+        "counts": [
+          47.0,
+          47.0,
+          42.0,
+          42.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "image": "amsterdam.mp41440.jpg",
+        "case": "amsterdam",
+        "counts": [
+          28.0,
+          28.0,
+          25.0,
+          25.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "image": "amsterdam.mp41350.jpg",
+        "case": "amsterdam",
+        "counts": [
+          23.0,
+          23.0,
+          23.0,
+          23.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "image": "mumbai.mp4360.jpg",
+        "case": "mumbai",
+        "counts": [
+          57.0,
+          117.0,
+          52.0,
+          53.0
+        ],
+        "precision": 0.48717948717948717,
+        "recall": 0.9811320754716981,
+        "f1": 0.6510708401976936
+      },
+      {
+        "image": "heathrow.mp4270.jpg",
+        "case": "heathrow",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          18.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "heathrow.mp4360.jpg",
+        "case": "heathrow",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          20.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "deep": {
+    "precision": 0.7379518072289156,
+    "recall": 0.8109090909090909,
+    "f1": 0.7727121652488137,
+    "images": 8,
+    "seconds": 0.2547883999941405,
+    "cases": {
+      "B747_crosswind_touchdown": {
+        "precision": 0.864406779661017,
+        "recall": 1.0,
+        "f1": 0.9272727272727274
+      },
+      "amsterdam": {
+        "precision": 0.9433962264150944,
+        "recall": 0.9583333333333334,
+        "f1": 0.950806118230674
+      },
+      "mumbai": {
+        "precision": 0.4117647058823529,
+        "recall": 0.7735849056603774,
+        "f1": 0.5374531835205993
+      },
+      "heathrow": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "details": [
+      {
+        "image": "B747_crosswind_touchdown.mp4360.jpg",
+        "case": "B747_crosswind_touchdown",
+        "counts": [
+          51.0,
+          72.0,
+          45.0,
+          45.0
+        ],
+        "precision": 0.7083333333333334,
+        "recall": 1.0,
+        "f1": 0.8292682926829268
+      },
+      {
+        "image": "B747_crosswind_touchdown.mp4270.jpg",
+        "case": "B747_crosswind_touchdown",
+        "counts": [
+          56.0,
+          59.0,
+          49.0,
+          49.0
+        ],
+        "precision": 0.9491525423728814,
+        "recall": 1.0,
+        "f1": 0.9739130434782608
+      },
+      {
+        "image": "B747_crosswind_touchdown.mp4180.jpg",
+        "case": "B747_crosswind_touchdown",
+        "counts": [
+          46.0,
+          46.0,
+          42.0,
+          42.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "image": "amsterdam.mp41440.jpg",
+        "case": "amsterdam",
+        "counts": [
+          28.0,
+          31.0,
+          25.0,
+          25.0
+        ],
+        "precision": 0.9032258064516129,
+        "recall": 1.0,
+        "f1": 0.9491525423728813
+      },
+      {
+        "image": "amsterdam.mp41350.jpg",
+        "case": "amsterdam",
+        "counts": [
+          22.0,
+          22.0,
+          21.0,
+          23.0
+        ],
+        "precision": 1.0,
+        "recall": 0.9130434782608695,
+        "f1": 0.9545454545454545
+      },
+      {
+        "image": "mumbai.mp4360.jpg",
+        "case": "mumbai",
+        "counts": [
+          42.0,
+          102.0,
+          41.0,
+          53.0
+        ],
+        "precision": 0.4117647058823529,
+        "recall": 0.7735849056603774,
+        "f1": 0.5374531835205993
+      },
+      {
+        "image": "heathrow.mp4270.jpg",
+        "case": "heathrow",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          18.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "image": "heathrow.mp4360.jpg",
+        "case": "heathrow",
+        "counts": [
+          0.0,
+          0.0,
+          0.0,
+          20.0
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  }
+}
