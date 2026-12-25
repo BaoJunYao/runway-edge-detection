@@ -42,3 +42,4 @@ desktop.ini
 !/outputs/evaluation/*.json
 !/outputs/evaluation/validation_*.jpg
 !/outputs/evaluation/near_*.jpg
+/materials/edge_annotation_example.png

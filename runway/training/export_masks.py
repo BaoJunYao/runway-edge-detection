@@ -1,4 +1,4 @@
-"""Export native-size reference masks and one file index for the coursework."""
+"""Export native-resolution reference masks and the dataset split manifest."""
 import csv
 import cv2
 import numpy as np

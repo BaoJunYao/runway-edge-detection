@@ -1,19 +1,19 @@
-作业二 · 机场跑道左右白色标线素材
+机场跑道边线检测 · 数据来源与标注规范
 
-已下载｜真实着陆照片
+项目数据集｜真实着陆照片
 名称　Runway from Landing Aircraft Perspective Dataset，GH Daniel，2026，v1
 发布页　https://zenodo.org/records/18328871
 原视频来源清单　https://github.com/Hayniel/Real-Aircraft-Landing-Footage-Dataset
 发布页许可　CC BY 4.0，https://creativecommons.org/licenses/by/4.0/
-作者列出了各段视频的原作者与原始出处，报告引用所用素材时可一并注明。
+各航次的拍摄者与原始视频网址见上述来源清单。
 本地原图　Real_Aircraft_Landing_Footage_Dataset/images/
 本地原标注　Real_Aircraft_Landing_Footage_Dataset/labels/
 下载文件名　Real_Aircraft_Landing_Footage_Dataset.zip（540 个文件已逐一核对，项目内仅保留解压内容）
 原始压缩包 MD5　df6fe02cb3f1ef528c73054e2ecb6b4a
 
-270 张 JPG 均能打开并能匹配同名标注，265 份 TXT、5 份 JSON。原标注描述跑道目标的位置和几何范围。作业要标出两侧实际可见的白色漆线，需自制标注。边线不可辨时跳过或单独记录，勿沿草地、路面交界或边灯猜画。
+270 张 JPG 均能打开并能匹配同名标注，265 份 TXT、5 份 JSON。原标注描述跑道目标的位置和几何范围。项目另行标注两侧实际可见的白色漆线。边线无法辨认时保留缺失状态，避免沿草地、路面交界或边灯推断。
 
-从这几张开始挑图（相对于 images/）
+代表性样本（相对于 images/）
 B747_crosswind_touchdown.mp4360.jpg　近景正前方，有入口条纹和中线，适合辨别目标与干扰。
 Barcelona.mp41530.jpg　白天进近，画面较宽，能同时观察左右两侧。
 POV Landing a Boeing 777.mp4450.jpg　画面带倾角，可作为另一种观察角度。
@@ -21,7 +21,7 @@ Congonhas.mp42790.jpg　白天近景，周围有其他道面，可用于检查�
 amsterdam.mp4720.jpg　跑道相对画面倾斜，适合补充侧向构图。
 mumbai.mp4360.jpg　低能见度并有灯光，适合作为困难候选，标注前放大确认漆线。
 
-按原视频或同一次进近划分训练和验证。相同文件名前缀的帧放在同一组，landing_oradea_romania 与 landing_oradea_romania_part2 两段也一起分组。老师提供的视频放在 test_video/runway.mp4，单独用于最终测试。
+按原视频或同一次进近划分训练和验证。相同文件名前缀的帧放在同一组，landing_oradea_romania 与 landing_oradea_romania_part2 两段也一起分组。本地视频输入 test_video/runway.mp4 仅用于推理与结果核验。
 
 自行抽帧的原视频入口（仅提供链接）
 巴黎戴高乐机场，Sygoletto，Baïonnette CDG，1280×720，约 2 分 22 秒。驾驶舱横向调整后落在 26R，可筛选接近阶段的偏轴、近景帧。文件页 Original file 可下载。

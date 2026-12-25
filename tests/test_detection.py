@@ -1,4 +1,4 @@
-"""Small deterministic regression checks. Does not open the coursework video."""
+"""Deterministic regression tests for single-frame runway detection."""
 import unittest
 
 import cv2

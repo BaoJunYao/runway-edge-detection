@@ -16,7 +16,7 @@ def main():
     torch.set_num_threads(4)
     cv2.setNumThreads(1)
     rng=np.random.default_rng(seed)
-    # 只读已分组的公开照片。老师提供的视频不在这些索引中。
+    # 训练与验证仅读取已分组的公开照片，不读取视频输入目录。
     rows=examples()
     groups = {r['group'] for r in rows if r['split'] == 'train'}
     if any(r['group'] in groups for r in rows if r['split'] == 'val'):
